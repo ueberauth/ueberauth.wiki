@@ -1,0 +1,34 @@
+## List of Strategies
+
+This is a list of the strategies that are available for Überauth.  If you have implemented a strategy and would like to link to it here, feel free!
+
+## Provider Strategies
+These strategies are to be used directly to authenticate with various third-party services. 
+
+*Note*: **Official** designates a strategy is maintained by developers of the service itself.
+
+**Please keep the list in alphabetical order.**
+
+<table>
+  <thead><tr><th>Provider</th><th>Notes</th><th>Author</th><th>Status</th><th>Official?</th></thead>
+  <tbody>
+  <tr><th><a href='https://github.com/ueberauth/ueberauth_facebook'>Facebook</a></th><td>Authenticate using the <a href='https://developers.facebook.com/'>Facebook API</a>.</td><td><a href='/ueberauth'>Überauth Team</a></td><td><i>Released</i></td><td>No</td></tr>
+  <tr><th><a href='https://github.com/ueberauth/ueberauth_github'>GitHub</a></th><td>Authenticate using the <a href='https://developer.github.com/v3/'>GitHub API</a>.</td><td><a href='/ueberauth'>Überauth Team</a></td><td><i>Released</i></td><td>No</td></tr>
+  <tr><th><a href='https://github.com/ueberauth/ueberauth_google'>Google</a></th><td>Authenticate using the <a href='https://console.developers.google.com/'>Google API</a>.</td><td><a href='/ueberauth'>Überauth Team</a></td><td><i>Released</i></td><td>No</td></tr>
+  <tr><th><a href='https://github.com/ueberauth/ueberauth_slack'>Slack</a></th><td>Authenticate using the <a href='https://api.slack.com/'>Slack API</a>.</td><td><a href='/ueberauth'>Überauth Team</a></td><td><i>Released</i></td><td>No</td></tr>
+  <tr><th><a href='https://github.com/ueberauth/ueberauth_twitter'>Twitter</a></th><td>Authenticate using the <a href='https://dev.twitter.com/overview/documentation'>Twitter API</a>.</td><td><a href='/ueberauth'>Überauth Team</a></td><td><i>Released</i></td><td>No</td></tr>
+</tbody>
+</table>
+
+## Developer Strategies
+
+These strategies can be used as building blocks for other strategies or to leverage open standards and other common authentication systems.
+
+**Please keep the list in alphabetical order.**
+
+<table>
+  <thead><tr><th>Provider</th><th>Notes</th><th>Author</th><th>Status</th><th>Official?</th></thead>
+  <tbody>
+  <tr><th><a href='https://github.com/ueberauth/ueberauth_identity'>Identity</a></th><td>A basic username/password strategy.</td><td><a href='/ueberauth'>Überauth Team</a></td><td><i>Released</i></td><td></td></tr>
+</tbody>
+</table>
