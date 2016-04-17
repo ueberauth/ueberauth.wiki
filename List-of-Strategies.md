@@ -1,5 +1,3 @@
-## List of Strategies
-
 This is a list of the strategies that are available for Überauth.  If you have implemented a strategy and would like to link to it here, feel free!
 
 ## Provider Strategies
