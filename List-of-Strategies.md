@@ -16,6 +16,7 @@ These strategies are to be used directly to authenticate with various third-part
   <tr><th><a href='https://github.com/ueberauth/ueberauth_slack'>Slack</a></th><td>Authenticate using the <a href='https://api.slack.com/'>Slack API</a>.</td><td><a href='/ueberauth'>Überauth Team</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/ueberauth/ueberauth_twitter'>Twitter</a></th><td>Authenticate using the <a href='https://dev.twitter.com/overview/documentation'>Twitter API</a>.</td><td><a href='/ueberauth'>Überauth Team</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/sobolevn/ueberauth_vk'>vk.com</a></th><td>Authenticate using the <a href='https://vk.com/dev'>VK API</a>.</td><td><a href='/sobolevn'>sobolevn</a></td><td><i>Released</i></td><td>No</td></tr>
+  <tr><th><a href='https://github.com/he9qi/ueberauth_weibo'>Weibo</a></th><td>Authenticate using the <a href='http://open.weibo.com'>Weibo API</a>.</td><td><a href='/he9qi'>he9qi</a></td><td><i>Released</i></td><td>No</td></tr>
 </tbody>
 </table>
 
