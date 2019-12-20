@@ -12,6 +12,7 @@ These strategies are to be used directly to authenticate with various third-part
   <tbody>
   <tr><th><a href='https://github.com/jmerriweather/ueberauth_adfs'>ADFS</a></th><td>Authenticate using Active Directory Federation Services (ADFS).</td><td><a href='/jmerriweather'>Jonathan Merriweather</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/sntran/ueberauth_auth0'>Auth0</a></th><td>Authenticate using Auth0.</td><td><a href='/sntran'>Son Tran-Nguyen</a></td><td><i>Released</i></td><td>No</td></tr>
+  <tr><th><a href='https://github.com/mbta/ueberauth_cognito'>AWS Cognito</a></th><td>Authenticate using <a href="https://aws.amazon.com/cognito/">AWS Cognito</a>.</td><td><a href='/mbta'>MBTA</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/schwarz/ueberauth_bnet'>Battle.net</a></th><td>Authenticate using the <a href='https://dev.battle.net/docs/read/oauth'>Battle.net API</a>.</td><td><a href='/schwarz'>Bernhard Schwarz</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/willsoto/ueberauth_bungie'>Bungie</a></th><td>Authenticate using the <a href='https://github.com/Bungie-net/api/wiki/OAuth-Documentation'>Bungie API</a>.</td><td><a href='/willsoto'>Will Soto</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/marceldegraaf/ueberauth_cas'>CAS</a></th><td>Authenticate using a Central Authentication Server.</td><td><a href='/marceldegraaf'>Marcel de Graaf</a></td><td><i>Released</i></td><td>No</td></tr>
