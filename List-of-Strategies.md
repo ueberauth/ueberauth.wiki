@@ -55,6 +55,7 @@ These strategies are to be used directly to authenticate with various third-part
   <tr><th><a href='https://github.com/derek-zhou/ueberauth_wordpress'>Wordpress</a></th><td>Authenticate using the <a href='https://developer.wordpress.com/'>Wordpress API</a>.</td><td><a href='/derek-zhou'>derek-zhou</a></td><td><i>Beta</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/nsweeting/ueberauth_weebly'>Weebly</a></th><td>Authenticate using the <a href='https://dev.weebly.com/'>Weebly API</a>.</td><td><a href='/nweeting'>nweeting</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/romul/ueberauth_yandex'>Yandex</a></th><td>Authenticate using the <a href='https://tech.yandex.ru/oauth/'>Yandex API</a>.</td><td><a href='/romul'>romul</a></td><td><i>Released</i></td><td>No</td></tr>
+  <tr><th><a href='https://github.com/svycal/ueberauth_zoom'>Zoom</a></th><td>Authenticate using the <a href='https://marketplace.zoom.us/docs/api-reference/zoom-api/'>Zoom API</a>.</td><td><a href='/svycal'>SavvyCal Team</a></td><td><i>Released</i></td><td>No</td></tr>
 </tbody>
 </table>
 
