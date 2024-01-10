@@ -60,6 +60,7 @@ These strategies are to be used directly to authenticate with various third-part
   </td>
   <td>No</td>
 </tr>
+  <tr><th><a href='https://gitlab.com/paulswartz/ueberauth_oidcc'>OpenID Connect</a></th><td>Generic OpenID Connect authentication, based on the <a href="https://github.com/erlef/oidcc">Oidcc</a> library.</td><td><a href='https://paulswartz.net/'>Paul Swartz</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/smeevil/ueberauth_paypal'>Paypal</a></th><td>Authenticate using the <a href='http://developer.paypal.com'>Paypal API</a>.</td><td><a href='/smeevil'>smeevil</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/ueberauth/ueberauth_slack'>Slack</a></th><td>Authenticate using the <a href='https://api.slack.com/'>Slack API</a>.</td><td><a href='/ueberauth'>Überauth Team</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/cgorshing/ueberauth_stackoverflow'>StackOverflow</a></th><td>Authenticate using the <a href='https://stackapps.com/apps/oauth/'>StackOverflow API</a>.</td><td><a href='https://github.com/cgorshing'>Chad Gorshing</a></td><td><i>Beta</i></td><td>No</td></tr>
@@ -92,5 +93,6 @@ These strategies can be used as building blocks for other strategies or to lever
   <thead><tr><th>Provider</th><th>Notes</th><th>Author</th><th>Status</th><th>Official?</th></thead>
   <tbody>
   <tr><th><a href='https://github.com/ueberauth/ueberauth_identity'>Identity</a></th><td>A basic username/password strategy.</td><td><a href='/ueberauth'>Überauth Team</a></td><td><i>Released</i></td><td></td></tr>
+  <tr><th><a href='https://gitlab.com/paulswartz/ueberauth_oidcc'>OpenID Connect</a></th><td>Generic OpenID Connect authentication, based on the <a href="https://github.com/erlef/oidcc">Oidcc</a> library.</td><td><a href='https://paulswartz.net/'>Paul Swartz</a></td><td><i>Released</i></td><td>No</td></tr>
 </tbody>
 </table>
